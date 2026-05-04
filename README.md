@@ -21,5 +21,19 @@ Anatomia de uma tag Elementos e aninhamento Em HTML, um elemento pode ficar dent
 
 </body>
 
+git commit -m "Criação da atividade HTML" -m "
+Adiciona página web desenvolvida em HTML e CSS contendo:
+
+- Linha horizontal para separação de conteúdo
+- Resumo sobre o curso técnico em informática
+- Expectativas iniciais e conclusão sobre aprendizado
+- Tabela com disciplinas estudadas até o momento
+
+Objetivo do projeto:
+Praticar a estrutura básica do HTML, uso de tabelas e estilização com CSS.
+
+Aluno: Marconio Antonio Matos
+"
+
 
 
